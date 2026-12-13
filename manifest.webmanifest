@@ -1,0 +1,15 @@
+{
+  "name": "Biệt đội Cún – Sử Địa 4",
+  "short_name": "Biệt đội Cún",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F9F3E5",
+  "theme_color": "#F9F3E5",
+  "icons": [
+    {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
